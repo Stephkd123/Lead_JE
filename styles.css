@@ -103,6 +103,10 @@ img { max-width: 100%; height: auto; border-radius: var(--radius); }
   display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;
   margin-bottom: 0.1rem;
 }
+.slide img.slide-image--contain {
+  width: auto; max-width: 100%; max-height: 70vh; aspect-ratio: auto;
+  object-fit: contain; margin: 0 auto 0.1rem;
+}
 .slide blockquote { margin: 0; padding: 2rem 1rem; font-size: 1.5rem; line-height: 1.5; color: var(--brand); }
 .slide figcaption { color: var(--muted); margin-bottom: 0.1rem;}
 .dots { display: flex; justify-content: center; gap: 0.6rem; margin: 0.8rem 0 0; }
